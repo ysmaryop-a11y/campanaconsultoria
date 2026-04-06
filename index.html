@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>CanaryFit Gym | El mejor Gimnasio en Canarias y Entrenamiento Personal</title>
+    <meta name="description" content="Entrena en CanaryFit, tu gimnasio en Canarias líder en fitness, CrossFit y nutrición. Instalaciones de lujo, entrenadores titulados y el mejor ambiente. ¡Prueba un día gratis!">
+    <meta name="keywords" content="gimnasio canarias, fitness tenerife, musculación las palmas, entrenamiento personal, clases dirigidas canarias">
+    <link rel="canonical" href="https://www.canaryfit.com/" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header con Navegación (SEO: Enlaces Internos) -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Canary<span>Fit</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <!-- Enlace Saliente (SEO: Autoridad) -->
+                <li><a href="https://www.salud.es" target="_blank" rel="noopener">Salud y Deporte</a></li>
+            </ul>
+            <a href="#contacto" class="cta-nav">¡Únete Ahora!</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section (SEO: H1 principal) -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Gimnasio en Canarias para Transformar tu Cuerpo</h1>
+                <p>Ubicados en el corazón de las islas, ofrecemos tecnología de punta y entrenamientos personalizados para que alcances tus metas.</p>
+                <div class="hero-btns">
+                    <a href="#contacto" class="cta-main">Clase de Prueba Gratis</a>
+                    <a href="#servicios" class="cta-secondary">Ver Servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios (SEO: H2 y Etiquetas ALT) -->
+        <section id="servicios" class="services">
+            <h2>Nuestros Servicios de Fitness en Canarias</h2>
+            <p class="subtitle">Especialistas en salud física y bienestar integral.</p>
+            
+            <div class="grid-services">
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=400" alt="Zona de peso libre en gimnasio CanaryFit Canarias">
+                    <h3>Musculación y Cardio</h3>
+                    <p>Maquinaria de última generación para hipertrofia y resistencia cardiovascular.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=400" alt="Clase de Crossfit en grupo en Las Palmas">
+                    <h3>Entrenamiento Funcional</h3>
+                    <p>Mejora tu agilidad y fuerza con nuestros circuitos de alta intensidad.</p>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=400" alt="Entrenador personal asesorando a cliente en Canarias">
+                    <h3>Entrenador Personal</h3>
+                    <p>Planes a medida con expertos en biomecánica y nutrición deportiva.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de Reseñas (Social Proof) -->
+        <section id="resenas" class="testimonials">
+            <h2>Lo que dicen nuestros socios</h2>
+            <div class="testimonial-box">
+                <p>"El mejor gimnasio de Canarias. El ambiente es increíble y los entrenadores realmente saben lo que hacen. ¡100% recomendado!"</p>
+                <span>- Carlos Rodríguez, Santa Cruz de Tenerife</span>
+            </div>
+        </section>
+
+        <!-- Contacto y Datos (SEO: Local y RGPD) -->
+        <section id="contacto" class="contact">
+            <h2>Contacta con CanaryFit</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo electrónico" required>
+                <select>
+                    <option>Interés: Entrenamiento Personal</option>
+                    <option>Interés: Clases Grupales</option>
+                    <option>Interés: Nutrición</option>
+                </select>
+                <div class="rgpd-check">
+                    <input type="checkbox" id="privacy" required>
+                    <label for="privacy">He leído y acepto la <a href="#">Política de Privacidad y Protección de Datos</a>.</label>
+                </div>
+                <button type="submit" class="cta-main">Solicitar Información</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 CanaryFit Gym - Tu Fitness en Canarias. Todos los derechos reservados.</p>
+            <p>Calle Ficticia 123, Las Palmas de Gran Canaria | Tel: 928 00 00 00</p>
+        </div>
+    </footer>
+
+    <!-- Banner de Cookies -->
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Utilizamos cookies propias y de terceros para mejorar tu experiencia. Al seguir navegando, aceptas nuestro <a href="#">uso de cookies</a>.</p>
+        <button onclick="acceptCookies()">Aceptar</button>
+    </div>
+
+    <script>
+        function acceptCookies() {
+            document.getElementById('cookie-banner').style.display = 'none';
+            localStorage.setItem('cookiesAccepted', 'true');
+        }
+        window.onload = function() {
+            if(localStorage.getItem('cookiesAccepted')) {
+                document.getElementById('cookie-banner').style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
